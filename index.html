@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>RHODE Beauty</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="product-cursor" id="productCursor" aria-hidden="true">＋</div>
+
+<!-- HEADER -->
+<header class="liquid-header">
+    <div class="header-content">
+
+        <nav class="nav-left">
+            <a href="#collection">SHOP</a>
+            <a href="#about">ABOUT</a>
+        </nav>
+
+        <a class="logo" href="#home">rhode</a>
+
+        <nav class="nav-right">
+            <a href="#collection">COLLECTION</a>
+            <a href="#footer">CONTACT</a>
+
+            <span class="header-icons">
+              <a class="header-icon" href="#account" id="accountButton" aria-label="My Account">
+    <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3.5"/>
+        <path d="M5 21c0-4 3.1-7 7-7s7 3 7 7"/>
+    </svg>
+</a>
+
+                <a class="header-icon" href="#collection" aria-label="Bag">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M5 8H19L20 21H4L5 8Z"/>
+                        <path d="M9 8V6A3 3 0 0 1 15 6V8"/>
+                    </svg>
+                </a>
+            </span>
+        </nav>
+
+    </div>
+
+    <div class="liquid-drips">
+        <span class="drip d1"></span>
+        <span class="drip d2"></span>
+        <span class="drip d3"></span>
+        <span class="drip d4"></span>
+        <span class="drip d5"></span>
+        <span class="drip d6"></span>
+    </div>
+</header>
+
+<!-- RHODE LOGIN POPUP -->
+<div class="login-overlay" id="loginOverlay">
+
+    <div class="login-box">
+
+        <button class="login-close" id="closeLogin">&times;</button>
+
+        <div class="login-logo">rhode</div>
+
+        <div class="eyebrow">✦ WELCOME BACK</div>
+
+        <h2>LOGIN TO YOUR ACCOUNT</h2>
+
+        <p>Welcome back! We're happy to see you.</p>
+
+        <form id="loginForm">
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit" class="login-submit">
+                LOG IN
+            </button>
+
+        </form>
+
+        <div class="login-footer">
+            Don't have an account?
+            <a href="#" id="createAccount">Create Account</a>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- RHODE SIGNUP POPUP -->
+<div class="login-overlay" id="signupOverlay">
+
+    <div class="login-box">
+
+        <button class="login-close" id="closeSignup">&times;</button>
+
+        <div class="login-logo">rhode</div>
+
+        <div class="eyebrow">✦ JOIN THE RHODE WORLD</div>
+
+        <h2>CREATE YOUR ACCOUNT</h2>
+
+        <p>Join us and discover your beauty essentials.</p>
+
+        <form id="signupForm">
+
+            <input type="text" id="signupName"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="signupEmail"
+                   placeholder="Email Address" required>
+
+            <input type="password" id="signupPassword"
+                   placeholder="Password" required minlength="6">
+
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm Password" required minlength="6">
+
+            <button type="submit" class="login-submit">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <div class="login-footer">
+            Already have an account?
+            <a href="#" id="backToLogin">Log In</a>
+        </div>
+
+    </div>
+</div>
+<!-- ACCOUNT POPUP -->
+<div class="login-overlay" id="accountPopup">
+
+    <div class="login-box">
+
+        <button class="login-close" id="closeAccountPopup">&times;</button>
+
+        <div class="login-logo">rhode</div>
+
+        <div class="eyebrow">✦ YOUR ACCOUNT</div>
+
+        <h2 id="accountWelcome">WELCOME BACK</h2>
+
+        <p>You are currently logged in.</p>
+
+        <button class="login-submit" id="logoutButton">
+            LOG OUT
+        </button>
+
+    </div>
+
+</div>
+<!-- HOME -->
+<section class="hero" id="home">
+    <img src="1.jpg" alt="Rhode Beauty hero">
+</section>
+
+<!-- FIND YOUR SHADE -->
+<section class="shade-section" id="find-shade">
+
+    <div class="section-intro">
+        <div class="eyebrow">✦ YOUR PERFECT LIP TINT</div>
+        <h1>FIND YOUR SHADE</h1>
+        <p>Choose your favorite shade and discover your Rhode look.</p>
+    </div>
+
+    <div class="shade-layout">
+
+        <input class="shade-radio" type="radio" name="shade" id="ribbon" checked>
+        <input class="shade-radio" type="radio" name="shade" id="salty">
+        <input class="shade-radio" type="radio" name="shade" id="espresso">
+
+        <div class="shade-options">
+
+            <h2>CHOOSE YOUR COLOR</h2>
+
+            <label class="shade-choice" for="ribbon">
+                <span class="shade-dot ribbon"></span>
+                <span>
+                    <strong>RIBBON</strong>
+                    <small>Sheer pink</small>
+                </span>
+            </label>
+
+            <label class="shade-choice" for="salty">
+                <span class="shade-dot salty"></span>
+                <span>
+                    <strong>SALTY ROSE</strong>
+                    <small>Rosy mauve</small>
+                </span>
+            </label>
+
+            <label class="shade-choice" for="espresso">
+                <span class="shade-dot espresso"></span>
+                <span>
+                    <strong>ESPRESSO</strong>
+                    <small>Deep brown</small>
+                </span>
+            </label>
+
+        </div>
+
+        <div class="shade-models">
+
+            <div class="shade-model model-ribbon">
+                <img src="10000.jpg" alt="Ribbon shade">
+            </div>
+
+            <div class="shade-model model-salty">
+                <img src="10001.jpg" alt="Salty Rose shade">
+            </div>
+
+            <div class="shade-model model-espresso">
+                <img src="10002.jpg" alt="Espresso shade">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- COLLECTION BOX -->
+<section class="collection-area" id="collection">
+
+    <div class="collection-shell" id="collectionShell" data-filter="all">
+
+        <!-- CATEGORY TABS -->
+        <div class="collection-top">
+
+            <h2>OUR COLLECTION</h2>
+
+            <div class="collection-tabs" role="tablist" aria-label="Product categories">
+
+                <button class="collection-tab active" data-filter="all">ALL</button>
+                <button class="collection-tab" data-filter="lips">LIPS</button>
+                <button class="collection-tab" data-filter="summer">SUMMER</button>
+                <button class="collection-tab" data-filter="winter">WINTER</button>
+
+            </div>
+        </div>
+
+        <!-- LIPS -->
+        <section class="collection-block lips-block" id="lips">
+
+            <div class="block-heading">
+                <div>
+                    <h3>LIPS</h3>
+                    <p>Find your everyday lip favorite.</p>
+                </div>
+            </div>
+
+            <div class="carousel-wrap">
+
+                <button class="carousel-arrow prev" aria-label="Previous lip products">
+                    ‹
+                </button>
+
+                <div class="lip-track" id="lipTrack">
+
+                    <article class="lip-card">
+                        <img class="lip-image" src="TOTY.jpg" alt="Lip product 1">
+                        <h4>Coming soon</h4>
+                        <p class="price">$19.99</p>
+                    </article>
+
+                    <article class="lip-card">
+                        <img class="lip-image" src="TOTY1.jpg" alt="Lip product 2">
+                        <h4>Coming soon</h4>
+                        <p class="price">$19.99</p>
+                    </article>
+
+                    <article class="lip-card">
+                        <img class="lip-image" src="TOTY2.jpg" alt="Lip product 3">
+                        <h4>Coming soon</h4>
+                        <p class="price">$19.99</p>
+                    </article>
+
+                    <article class="lip-card">
+                        <img class="lip-image" src="TOTY3.jpg" alt="Lip product 4">
+                        <h4>Coming soon</h4>
+                        <p class="price">$19.99</p>
+                    </article>
+
+                    <article class="lip-card">
+                        <img class="lip-image" src="TOTY4.jpg" alt="Lip product 5">
+                        <h4>Coming soon</h4>
+                        <p class="price">$19.99</p>
+                    </article>
+
+                </div>
+
+                <button class="carousel-arrow next" aria-label="Next lip products">
+                    ›
+                </button>
+
+            </div>
+        </section>
+                <!-- SUMMER -->
+        <section class="collection-block summer-block" id="summer">
+
+            <div class="block-heading">
+                <div>
+                    <h3>SUMMER</h3>
+                    <p>Warm days, effortless beauty.</p>
+                </div>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="99.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV99.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$19.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="88.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV88.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$24.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="18.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV18.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$24.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="16.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV16.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$19.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="20.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV20.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$49.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="11.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV11.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$38.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="13.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV13.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$24.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="25.jpg" alt="Summer product">
+                        <img class="hover-img" src="HV25.jpg" alt="Summer product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$18.99</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- WINTER -->
+        <section class="collection-block winter-block" id="winter">
+
+            <div class="block-heading">
+                <div>
+                    <h3>WINTER</h3>
+                    <p>Soft essentials for colder days.</p>
+                </div>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="100.jpg" alt="Winter product">
+                        <img class="hover-img" src="HV100.jpg" alt="Winter product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$31.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="101.jpg" alt="Winter product">
+                        <img class="hover-img" src="HV101.jpg" alt="Winter product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$45.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="102.jpg" alt="Winter product">
+                        <img class="hover-img" src="HV102.jpg" alt="Winter product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$36.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="103.jpg" alt="Winter product">
+                        <img class="hover-img" src="HV103.jpg" alt="Winter product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$24.99</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-picture">
+                        <img class="main-img" src="105.jpg" alt="Winter product">
+                        <img class="hover-img" src="HV105.jpg" alt="Winter product detail">
+                    </div>
+                    <h4>Rhode Beauty</h4>
+                    <p class="price">$23.99</p>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+</section>
+<!-- RHODE VIDEO -->
+<section class="rhode-video">
+
+   <div class="section-intro">
+    <div class="eyebrow">✦ REAL BEAUTY, REAL MOMENTS</div>
+    <h1>REAL RHODE EXPERIENCE</h1>
+    <p>Discover our products through a real experience.</p>
+</div>
+
+    <div class="rhode-video-frame">
+      <video class="rhode-local-video" controls autoplay muted loop playsinline>
+    <source src="rhodemp4.mp4" type="video/mp4">
+</video>
+    </div>
+
+</section>
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="eyebrow">✦ OUR STORY</div>
+
+    <h1 style="font:normal 2.6em Georgia,serif">About Rhode</h1>
+
+    <p>
+        Rhode is all about simple, thoughtful skincare and everyday
+        beauty essentials. Discover products made to fit effortlessly
+        into your routine.
+    </p>
+
+    <div class="about-grid">
+
+        <article class="about-card">
+            <h2>01</h2>
+            <h3>Skincare</h3>
+            <p>Everyday skincare essentials.</p>
+        </article>
+
+        <article class="about-card">
+            <h2>02</h2>
+            <h3>Lip Care</h3>
+            <p>Care and color in one.</p>
+        </article>
+
+        <article class="about-card">
+            <h2>03</h2>
+            <h3>Simplicity</h3>
+            <p>Less, but better.</p>
+        </article>
+
+        <article class="about-card">
+            <h2>04</h2>
+            <h3>Natural Glow</h3>
+            <p>Beauty made effortless.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+
+    <div class="footer-grid">
+
+        <div>
+            <div class="footer-logo">rhode</div>
+            <p>
+                Beauty in simplicity. Discover your everyday skincare
+                and beauty essentials.
+            </p>
+        </div>
+
+        <div>
+            <h4>MAIN</h4>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#collection">Shopping</a>
+        </div>
+
+        <div>
+            <h4>COLLECTIONS</h4>
+            <a href="#lips">Lips</a>
+            <a href="#summer">Summer</a>
+            <a href="#winter">Winter</a>
+        </div>
+
+        <div>
+            <h4>FOLLOW US</h4>
+            <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
+            <a href="https://www.tiktok.com/" target="_blank">TikTok ↗</a>
+            <a href="https://www.pinterest.com/" target="_blank">Pinterest ↗</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 RHODE BEAUTY. ALL RIGHTS RESERVED.</span>
+        <span>MADE WITH LOVE ♡</span>
+    </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="control.js"></script>
+
+</body>
+</html>
