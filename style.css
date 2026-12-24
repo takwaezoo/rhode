@@ -816,3 +816,8 @@ footer{
     white-space: nowrap;
     cursor: pointer;
 }
+@media (max-width: 600px) {
+  .nav-right > a { display: none !important; }
+  .header-content .logo { font-size: 24px !important; }
+}
+
